@@ -1,0 +1,9 @@
+
+DEFAULT_IMG_NAME1 = "./IMG_3_reduced.jpg"
+DEFAULT_IMG_NAME2 = "./IMG_4_reduced.jpg"
+
+ESC_KEY = 27
+
+EPSILON_DIST = 0.001
+MATCH_ALPHA = 4
+NB_FEATURES = 2500
